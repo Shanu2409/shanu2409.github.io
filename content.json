@@ -1,0 +1,298 @@
+{
+  "site": {
+    "name": "Shanukumar Singh",
+    "firstName": "Shanukumar",
+    "role": "Full-stack engineer",
+    "location": "Mumbai, India",
+    "email": "shanusingh2409@gmail.com",
+    "phone": "+91 89286 73265",
+    "updated": "December 2026",
+    "tagline": "Node and Python backends, React and Next.js on the web, Flutter on mobile.",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shanu2409/", "handle": "linkedin.com/in/shanu2409" },
+      { "label": "GitHub", "url": "https://github.com/Shanu2409", "handle": "github.com/Shanu2409" },
+      { "label": "LeetCode", "url": "https://leetcode.com/u/shanusingh2409/", "handle": "leetcode.com/u/shanusingh2409" },
+      { "label": "ResearchGate", "url": "https://www.researchgate.net/profile/Shanukumar-Singh", "handle": "researchgate.net/profile/Shanukumar-Singh" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Mumbai, India",
+    "lead": "Full-stack engineer. Node and Python backends, React and Next.js on the web, Flutter on mobile.",
+    "sub": "Nearly four years across fintech, mobility and AI products. Six papers published in 2024, two of them as first author. 654 problems solved on LeetCode."
+  },
+  "stats": [
+    { "value": 654, "suffix": "", "label": "LeetCode problems solved", "note": "195 easy, 342 medium, 117 hard" },
+    { "value": 6, "suffix": "", "label": "Published papers", "note": "Two of them as first author" },
+    { "value": 100000, "suffix": "+", "label": "Play Store downloads", "note": "On the trading app I ship" },
+    { "value": 4, "suffix": "", "label": "Years building software", "note": "Across five companies" }
+  ],
+  "about": {
+    "intro": "I am a software engineer, nearly four years in, mostly across fintech, mobility and AI products.",
+    "paragraphs": [
+      "Most of the work is backend APIs in Node and TypeScript or Python, with the web front end in React or Next.js and the mobile app in Flutter when a feature needs one.",
+      "Right now I am the only mobile developer on Stratzy's Flutter trading app, and the work reaches into the Node backend that serves it. Before that I built a fleet operations platform for vehicle leasing, government survey products used in the field across rural Maharashtra, and computer vision models for industrial clients.",
+      "Outside work I read and write about how systems behave under pressure, mostly the unglamorous parts like idempotency, retries and what happens when a request times out. Six papers from 2024 are on this site, and so is the LeetCode work that keeps the fundamentals sharp."
+    ],
+    "now": {
+      "label": "Currently",
+      "items": [
+        "Only mobile developer on the Stratzy Flutter trading app",
+        "Shipping the 2.14.x line to Google Play and TestFlight",
+        "Writing about retries, fee rows and idempotency keys"
+      ]
+    },
+    "facts": [
+      { "label": "Based in", "value": "Mumbai, India" },
+      { "label": "Working since", "value": "2022" },
+      { "label": "Education", "value": "B.Sc. Information Technology, Mumbai University" },
+      { "label": "Languages", "value": "TypeScript, Python, Dart, Kotlin, Java, C++" }
+    ]
+  },
+  "experience": [
+    {
+      "title": "Associate Engineer",
+      "org": "Stratzy Fintech",
+      "dates": "Jun 2026 to present",
+      "location": "Mumbai, on-site",
+      "stack": ["Flutter", "Dart", "Node", "Redis", "Crashlytics"],
+      "bullets": [
+        "Only mobile developer on Stratzy's Flutter trading app, which has passed 100,000 downloads on Google Play. Ten production releases between August and December 2026, versions 2.14.72 through 2.14.82.",
+        "The work reaches into the Node backend too. Broker-connect flows, a Dhan broker integration, and the margin and funds endpoints shared across servers.",
+        "Production crashes are mine to triage and fix. Crashlytics showed a 0.02% Android crash rate and 98.9% crash-free sessions on Android, 99.4% on iOS, for the week of 20 to 26 December.",
+        "Also brought in third-party services, including an Exotel WebRTC calling widget and Redis-backed caching paths."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "org": "Advance Mobility",
+      "dates": "Feb 2025 to May 2026",
+      "location": "Mumbai, on-site",
+      "stack": ["Flutter", "Next.js", "AWS", "CI/CD"],
+      "bullets": [
+        "Built the vehicle leasing and fleet operations platform behind 600+ vehicles and 1,500+ drivers, covering garage management, vendor and driver onboarding, KYC, job cards and live vehicle tracking.",
+        "Ola and Uber are both integrated into it.",
+        "Flutter and Next.js front ends on an AWS backend, with CI/CD pipelines and frequent deployments.",
+        "Field flows were built offline first, and tracking stayed live for drivers and vendors."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "org": "Shrameco",
+      "dates": "Jul 2024 to Feb 2025",
+      "location": "Mumbai, hybrid",
+      "stack": ["Flutter", "AWS", "Offline sync"],
+      "bullets": [
+        "Government survey products for Maharashtra, including the Majhi Ladki Bahin scheme app and the Shrameco survey app, used in the field across rural districts such as Gadchiroli and Nanded.",
+        "The survey app was fully dynamic. Questions and options were configured at runtime, so a new survey never needed a new build.",
+        "Offline first capture with local storage and sync on reconnect, plus conflict handling so two surveyors could cover the same household without either record being lost."
+      ]
+    },
+    {
+      "title": "Flutter Developer",
+      "org": "Naayatrade",
+      "dates": "May 2024 to Jul 2024",
+      "location": "Mumbai, on-site",
+      "stack": ["Flutter", "Next.js", "React"],
+      "bullets": [
+        "A B2B e-commerce app in Flutter, built for partner customers.",
+        "The admin dashboard behind it was mine as well, in Next.js and React."
+      ]
+    },
+    {
+      "title": "Software Developer, internship",
+      "org": "Filament AI",
+      "dates": "Apr 2023 to Dec 2023",
+      "location": "Hybrid",
+      "stack": ["Python", "YOLOv8", "Computer vision"],
+      "bullets": [
+        "Full stack across a mobile app and its backend. Also my first applied AI work.",
+        "Built YOLOv8 computer vision models in Python for fire detection and PPE detection.",
+        "That work went to enterprise clients, among them Sun Pharma, Tata Steel, ONGC and hospitals."
+      ]
+    }
+  ],
+  "projects": {
+    "work": [
+      {
+        "title": "Stratzy trading app",
+        "stack": ["Flutter", "Android and iOS", "Node"],
+        "text": "One Flutter codebase for both stores, with a cache-first data layer so charts and positions stay usable on a weak connection, broker login carried through per-broker WebViews, and a release line that ships to Play and TestFlight from the same build.",
+        "facts": ["100,000+ Play Store downloads", "Ten releases between August and December 2026", "0.02% Android crash rate in the week of 20 to 26 December"]
+      },
+      {
+        "title": "Advance Mobility fleet platform",
+        "stack": ["Flutter", "Next.js", "AWS"],
+        "text": "Field app for drivers and vendors on top of an AWS backend. Offline capture that queues writes locally and reconciles on reconnect, live vehicle tracking, and driver and vendor onboarding with KYC.",
+        "facts": ["600+ vehicles and 1,500+ drivers", "Ola and Uber both integrated", "Garage management, job cards and live tracking"]
+      },
+      {
+        "title": "Filament AI vision models",
+        "stack": ["YOLOv8", "Python"],
+        "text": "Detection pipeline trained for fire and PPE detection, run against live camera feeds, and deployed for industrial clients including Tata Steel, Sun Pharma and ONGC.",
+        "facts": ["Fire detection and PPE detection", "Deployed with enterprise clients", "First applied AI work"]
+      }
+    ],
+    "openSource": [
+      {
+        "title": "Assignment Dashboard",
+        "stack": ["Next.js 15", "TypeScript", "MUI", "D3.js", "MongoDB"],
+        "text": "Full-stack analytics dashboard over MongoDB with D3 visualisations and a live Vercel deployment.",
+        "url": "https://github.com/Shanu2409/assignment-dashboard"
+      },
+      {
+        "title": "Event Ticketing API",
+        "stack": ["Node.js", "Express", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
+        "text": "Ticketing backend with event CRUD, buyer authentication, booking and retrieval, cancellation, and search and filter endpoints.",
+        "url": "https://github.com/Shanu2409/event-ticketing-backend"
+      },
+      {
+        "title": "Multiplayer Ludo",
+        "stack": ["React", "Firebase Firestore"],
+        "text": "Real-time multiplayer board game. Rules, animations and state synced across every connected device.",
+        "url": "https://github.com/Shanu2409/ludo-game"
+      },
+      {
+        "title": "YouTube Channel Downloader",
+        "stack": ["Python", "yt-dlp"],
+        "text": "Automation that polls channels, downloads only new videos, skips Shorts and names files cleanly from config.",
+        "url": "https://github.com/Shanu2409/YT-local"
+      }
+    ]
+  },
+  "publications": {
+    "summary": "Six papers published in 2024, two of them as first author. The ResearchGate record shows 3,572 reads and 14 citations.",
+    "metrics": [
+      { "value": 6, "label": "Papers" },
+      { "value": 2, "label": "First author" },
+      { "value": 3572, "label": "Reads" },
+      { "value": 14, "label": "Citations" }
+    ],
+    "items": [
+      {
+        "id": "plant",
+        "index": "01",
+        "title": "AI-Driven Plant Disease Detection: Leveraging Deep Learning for Accurate Plant Disease Detection from Leaf Images",
+        "venue": "IJSR",
+        "venueFull": "International Journal of Science and Research",
+        "details": "Aug 2024",
+        "date": "2024-08",
+        "authors": ["S. Singh", "Z. Furtado", "A. Patil"],
+        "firstAuthor": true,
+        "tags": ["Machine learning"],
+        "abstract": "Deep-learning image classification of leaf images across six plant diseases, trained on two curated raw-image datasets. The only paper of the six with a working model behind it.",
+        "link": { "label": "doi.org/10.21275/SR24812105523", "url": "https://doi.org/10.21275/SR24812105523" }
+      },
+      {
+        "id": "privacy",
+        "index": "02",
+        "title": "A Comprehensive Study on Data Privacy Awareness in Diverse Indian Sectors",
+        "venue": "TIJER",
+        "venueFull": "TIJER, paper ID TIJER2404241",
+        "details": "May 2024",
+        "date": "2024-05",
+        "authors": ["S. Singh", "N. Sahu", "S. Shah", "Y. Kapadia", "K. Makwana"],
+        "firstAuthor": true,
+        "tags": ["Security", "Data"],
+        "abstract": "Data-privacy awareness across students, businessmen, working professionals and non-literate groups in India, gathered through surveys and interviews and analysed with data-mining techniques.",
+        "link": { "label": "doi.org/10.13140/RG.2.2.18491.02083", "url": "https://doi.org/10.13140/RG.2.2.18491.02083" }
+      },
+      {
+        "id": "phishing",
+        "index": "03",
+        "title": "Exploring Phishing Awareness and User Behavior: A Survey-based Investigation",
+        "venue": "IJRASET",
+        "venueFull": "IJRASET 12(4), 4713 to 4718",
+        "details": "Apr 2024",
+        "date": "2024-04",
+        "authors": ["M. Kudalkar", "J. Singh", "S. Singh"],
+        "firstAuthor": false,
+        "tags": ["Security"],
+        "abstract": "Public awareness of phishing, how often people meet it, what security practices they keep, and how they respond to a suspicious email.",
+        "link": { "label": "doi.org/10.22214/ijraset.2024.61106", "url": "https://doi.org/10.22214/ijraset.2024.61106" }
+      },
+      {
+        "id": "balancing",
+        "index": "04",
+        "title": "Balancing Act: Assessing the Impact of AI Tools on Active Learning in IT Practical Labs",
+        "venue": "IJRASET",
+        "venueFull": "IJRASET 12(4), 4121 to 4126",
+        "details": "Apr 2024",
+        "date": "2024-04",
+        "authors": ["S. Singh"],
+        "firstAuthor": true,
+        "tags": ["Machine learning", "Education"],
+        "abstract": "How students' growing reliance on AI tools in practical IT labs affects active learning and engagement.",
+        "link": { "label": "doi.org/10.22214/ijraset.2024.60493", "url": "https://doi.org/10.22214/ijraset.2024.60493" }
+      },
+      {
+        "id": "wellbeing",
+        "index": "05",
+        "title": "The Influence of Entertainment Consumption on Student Well-being",
+        "venue": "IRJET",
+        "venueFull": "IRJET 11(3), 226",
+        "details": "Mar 2024",
+        "date": "2024-03",
+        "authors": ["M. Kudalkar", "S. Singh", "N. Sahu", "S. Shah"],
+        "firstAuthor": false,
+        "tags": ["Data"],
+        "abstract": "How students consume entertainment, what motivates the choices, and how that affects stress relief, self-growth and academics.",
+        "link": { "label": "PDF at irjet.net", "url": "https://www.irjet.net/archives/V11/i3/IRJET-V11I331.pdf" }
+      },
+      {
+        "id": "alumni",
+        "index": "06",
+        "title": "The Impact of a Mobile App on Student-Alumni Communication and Engagement: A Case Study",
+        "venue": "IJRASET",
+        "venueFull": "IJRASET 12(2), 1654 to 1656",
+        "details": "Feb 2024",
+        "date": "2024-02",
+        "authors": ["J. Anthal", "Y. Kapadia", "A. Singh", "S. Singh"],
+        "firstAuthor": false,
+        "tags": ["Mobile"],
+        "abstract": "Effects of a student-built mobile app connecting college students and alumni on communication, networking and career development.",
+        "link": { "label": "doi.org/10.22214/ijraset.2024.58707", "url": "https://doi.org/10.22214/ijraset.2024.58707" }
+      }
+    ]
+  },
+  "leetcode": {
+    "solved": 654,
+    "total": 4152,
+    "breakdown": [
+      { "level": "Easy", "solved": 195, "total": 982 },
+      { "level": "Medium", "solved": 342, "total": 2166 },
+      { "level": "Hard", "solved": 117, "total": 1004 }
+    ],
+    "acceptance": "91.21%",
+    "badges": 12,
+    "streak": 116,
+    "ranking": 122522,
+    "languages": "C++ for 600 of them, Java for 60, pandas for 15",
+    "note": "Figures read from the public profile in December 2026.",
+    "url": "https://leetcode.com/u/shanusingh2409/"
+  },
+  "awards": [
+    { "title": "First prize, Code Clash", "detail": "Inter-college data structures and algorithms contest at Tolani College of Commerce with Mumbai University, representing Thakur College", "date": "Sep 2023" },
+    { "title": "Three first prizes at one event", "detail": "AI debate, IT quiz and blind coding at the MVM College of Commerce and Science inter-college IT event", "date": "2023" }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["TypeScript", "JavaScript", "Python", "Dart", "Kotlin", "Java", "C++", "SQL"] },
+    { "group": "Backend", "items": ["Node.js", "Express", "REST API design", "JWT auth", "FastAPI", "Django", "NestJS", "Prisma", "PostgreSQL", "MongoDB", "Redis"] },
+    { "group": "Frontend", "items": ["React", "Next.js", "TypeScript", "Tailwind CSS", "MUI", "D3.js"] },
+    { "group": "Mobile", "items": ["Flutter", "Dart", "Kotlin and Android"] },
+    { "group": "Cloud and delivery", "items": ["AWS", "Docker", "CI/CD", "Git", "Postman", "Firebase"] },
+    { "group": "Data and ML", "items": ["Deep learning for image classification", "pandas", "NLP basics", "Data analysis"] }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Information Technology",
+      "school": "Thakur College of Science and Commerce, Mumbai University",
+      "dates": "2021 to 2024",
+      "detail": "CGPA 8.86 / 10"
+    }
+  ],
+  "certifications": "Udemy, 2023. Next.js and React, advanced React, Django, Dart, Tailwind CSS, Bootstrap 5, pandas for data analysis, Postman API testing.",
+  "contact": {
+    "heading": "Say hello",
+    "note": "Email is the fastest way to reach me. I am based in Mumbai and work on-site there."
+  }
+}
