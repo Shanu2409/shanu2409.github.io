@@ -55,12 +55,12 @@
 
   function buildControls() {
     var dots = SCHEMES.map(function (s) {
-      return '<button class="palette-dot" type="button" data-scheme="' + s.id +
+      return '<button class="palette-dot" type="button" data-magnetic data-scheme="' + s.id +
         '" style="--dot:' + s.dot + '" aria-label="Colour scheme: ' + esc(s.label) + '" aria-pressed="false"></button>';
     }).join("");
 
     var toggle =
-      '<button class="theme-toggle" type="button" aria-label="Switch theme">' +
+      '<button class="theme-toggle" type="button" data-magnetic aria-label="Switch theme">' +
         '<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.1M12 19.1v2.1M2.8 12h2.1M19.1 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5L17 7M7 17l-1.5 1.5"/></svg>' +
         '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z"/></svg>' +
       "</button>";
@@ -197,7 +197,7 @@
   }
 
   function paperCard(p, delay) {
-    return '<button class="paper-card reveal" type="button" data-paper="' + p.id + '" style="--d:' + delay + 'ms">' +
+    return '<button class="paper-card reveal" type="button" data-paper="' + p.id + '" data-cursor="Open" data-tilt style="--d:' + delay + 'ms">' +
       '<span class="ghost" aria-hidden="true">' + esc(p.index) + "</span>" +
       '<span class="pc-top"><span class="pc-venue">' + esc(p.venue) + '</span><span class="pc-date">' + esc(p.details) + "</span></span>" +
       "<h3>" + esc(p.title) + "</h3>" +
@@ -211,7 +211,7 @@
   function pageHead(n, eyebrow, title, lead) {
     return '<section class="section page-head"><div class="wrap">' +
       '<p class="eyebrow accent">' + esc(n) + " / " + esc(eyebrow) + "</p>" +
-      '<h1 class="display display-l" style="margin-top:14px;max-width:18ch">' + esc(title) + "</h1>" +
+      '<h1 class="display display-l" data-split style="margin-top:14px;max-width:18ch">' + esc(title) + "</h1>" +
       (lead ? '<p class="lead muted" style="margin-top:20px">' + esc(lead) + "</p>" : "") +
     "</div></section>";
   }
@@ -221,7 +221,9 @@
   function renderHome(d) {
     var statHtml = d.stats.map(statBlock).join("");
 
-    return '<section class="hero"><div class="wrap">' +
+    return '<section class="hero">' +
+        '<canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>' +
+        '<div class="wrap">' +
         '<div class="hero-top">' +
           '<p class="eyebrow">' + esc(d.hero.eyebrow) + "</p>" +
           '<span class="hero-status"><span class="dot"></span>' + esc(d.experience[0].title) + " at " + esc(d.experience[0].org) + "</span>" +
@@ -233,8 +235,8 @@
         '<p class="hero-lead">' + esc(d.hero.lead) + "</p>" +
         '<p class="hero-sub">' + esc(d.hero.sub) + "</p>" +
         '<div class="hero-actions">' +
-          '<a class="btn btn-primary" href="projects.html">See the work <span class="arr" aria-hidden="true">→</span></a>' +
-          '<a class="btn" href="publications.html">Read the papers <span class="arr" aria-hidden="true">→</span></a>' +
+          '<a class="btn btn-primary" data-magnetic href="projects.html">See the work <span class="arr" aria-hidden="true">→</span></a>' +
+          '<a class="btn" data-magnetic href="publications.html">Read the papers <span class="arr" aria-hidden="true">→</span></a>' +
           '<ul class="hero-links">' +
             '<li><a href="mailto:' + esc(d.site.email) + '">Email</a></li>' +
             d.site.links.slice(0, 3).map(function (l) {
@@ -249,7 +251,7 @@
 
       '<section class="section"><div class="wrap">' +
         '<div class="section-head">' +
-          "<h2>Selected work</h2>" +
+          "<h2 data-split>Selected work</h2>" +
           '<a class="mono link" href="projects.html">All projects</a>' +
         "</div>" +
         '<div class="grid grid-3">' + d.projects.work.map(function (p, i) { return workCard(p, i * 70); }).join("") + "</div>" +
@@ -257,7 +259,7 @@
 
       '<section class="section"><div class="wrap">' +
         '<div class="section-head">' +
-          "<h2>Six papers from 2024</h2>" +
+          "<h2 data-split>Six papers from 2024</h2>" +
           '<a class="mono link" href="publications.html">All papers</a>' +
         "</div>" +
         '<p class="body muted reveal" style="margin-top:-10px">' + esc(d.publications.summary) + "</p>" +
@@ -269,7 +271,7 @@
       '<section class="section"><div class="wrap">' +
         '<div class="grid grid-2" style="align-items:start">' +
           '<div class="reveal"><p class="eyebrow">About</p>' +
-            '<h2 class="display display-m" style="margin-top:14px">' + esc(d.about.intro) + "</h2>" +
+            '<h2 class="display display-m" data-split style="margin-top:14px">' + esc(d.about.intro) + "</h2>" +
             '<p class="body muted" style="margin-top:18px">' + esc(d.about.paragraphs[1]) + "</p>" +
             '<a class="btn" style="margin-top:24px" href="about.html">More about me <span class="arr" aria-hidden="true">→</span></a>' +
           "</div>" +
@@ -305,7 +307,7 @@
       "</div></section>" +
 
       '<section class="section"><div class="wrap">' +
-        '<div class="section-head"><h2>Education</h2><a class="mono link" href="experience.html">Experience</a></div>' +
+        '<div class="section-head"><h2 data-split>Education</h2><a class="mono link" href="experience.html">Experience</a></div>' +
         d.education.map(function (e) {
           return '<div class="card reveal" style="max-width:640px">' +
             '<div class="top"><h3>' + esc(e.degree) + '</h3><span class="mono muted">' + esc(e.dates) + "</span></div>" +
@@ -341,11 +343,11 @@
   function renderProjects(d) {
     return pageHead("03", "Projects", "Things I built and shipped", "Work I did at a company, then the repositories anyone can read.") +
       '<section class="section" style="border-top:0;padding-top:0"><div class="wrap">' +
-        '<div class="section-head"><h2>At work</h2><span class="mono muted">Shipped to real users</span></div>' +
+        '<div class="section-head"><h2 data-split>At work</h2><span class="mono muted">Shipped to real users</span></div>' +
         '<div class="grid grid-3">' + d.projects.work.map(function (p, i) { return workCard(p, i * 70); }).join("") + "</div>" +
       "</div></section>" +
       '<section class="section"><div class="wrap">' +
-        '<div class="section-head"><h2>Open source</h2><a class="mono link" href="' + d.site.links[1].url + '" target="_blank" rel="noopener">All repositories</a></div>' +
+        '<div class="section-head"><h2 data-split>Open source</h2><a class="mono link" href="' + d.site.links[1].url + '" target="_blank" rel="noopener">All repositories</a></div>' +
         '<div class="grid grid-2">' + d.projects.openSource.map(function (p, i) { return repoCard(p, i * 70); }).join("") + "</div>" +
       "</div></section>";
   }
@@ -381,10 +383,24 @@
         '<p class="body muted" style="margin-top:26px">' + esc(d.publications.summary) + "</p>" +
       "</div></section>" +
 
+      '<section class="section shelf-section" id="shelf-section">' +
+        '<div class="shelf-panel">' +
+          '<div class="wrap">' +
+            '<div class="section-head"><h2 data-split>The shelf</h2><span class="mono muted">Open any cover</span></div>' +
+            '<div class="filters">' + filters + "</div>" +
+          "</div>" +
+          '<div class="shelf" id="shelf"><div class="shelf-track" id="paper-grid">' +
+            items.map(function (p, i) { return paperCard(p, i * 60); }).join("") +
+          "</div></div>" +
+          '<div class="wrap shelf-foot">' +
+            '<span class="mono muted shelf-hint">Scroll to move through the shelf</span>' +
+            '<span class="shelf-bar" aria-hidden="true"><i></i></span>' +
+          "</div>" +
+        "</div>" +
+      "</section>" +
+
       '<section class="section"><div class="wrap">' +
-        '<div class="section-head"><h2>The shelf</h2><span class="mono muted">Open any cover</span></div>' +
-        '<div class="filters">' + filters + "</div>" +
-        '<div class="paper-grid" id="paper-grid">' + items.map(function (p, i) { return paperCard(p, i * 60); }).join("") + "</div>" +
+        '<div class="section-head"><h2 data-split>Every paper</h2><span class="mono muted">All six, with venue and date</span></div>' +
         '<ul class="paper-list reveal">' + list + "</ul>" +
       "</div></section>" +
       '<dialog class="paper-dialog" id="paper-dialog" aria-labelledby="dlg-title"></dialog>';
@@ -420,7 +436,7 @@
       '<section class="section"><div class="wrap"><div class="skill-groups">' + groups + "</div></div></section>" +
 
       '<section class="section"><div class="wrap">' +
-        '<div class="section-head"><h2>Problem solving</h2><a class="mono link" href="' + d.leetcode.url + '" target="_blank" rel="noopener">LeetCode profile</a></div>' +
+        '<div class="section-head"><h2 data-split>Problem solving</h2><a class="mono link" href="' + d.leetcode.url + '" target="_blank" rel="noopener">LeetCode profile</a></div>' +
         '<div class="leet">' +
           '<div class="reveal">' +
             '<p class="leet-big tnum"><span data-count="' + d.leetcode.solved + '">0</span><span class="of">of ' + num(d.leetcode.total) + "</span></p>" +
@@ -447,7 +463,12 @@
         '<p class="eyebrow accent">06 / Contact</p>' +
         '<h1 class="display display-xl" style="margin-top:16px">' + esc(d.contact.heading) + "</h1>" +
         '<p class="body muted" style="margin-top:20px">' + esc(d.contact.note) + "</p>" +
-        '<a class="contact-mail link" style="margin-top:clamp(28px,6vh,56px)" href="mailto:' + esc(d.site.email) + '">' + esc(d.site.email) + "</a>" +
+        '<div class="contact-actions">' +
+          '<a class="contact-mail link" href="mailto:' + esc(d.site.email) + '">' + esc(d.site.email) + "</a>" +
+          '<button class="btn copy-btn" type="button" data-magnetic data-copy="' + esc(d.site.email) + '">' +
+            '<span class="copy-text">Copy email</span>' +
+          "</button>" +
+        "</div>" +
       "</div></section>" +
       '<section class="section" style="border-top:0;padding-top:0"><div class="wrap">' +
         '<div class="contact-grid">' +
@@ -555,6 +576,7 @@
         "</div>";
       dlg.querySelector(".dialog-close").addEventListener("click", function () { dlg.close(); });
       dlg.showModal();
+      document.dispatchEvent(new CustomEvent("dialog:open", { detail: { dialog: dlg } }));
     };
 
     document.querySelectorAll("[data-paper]").forEach(function (el) {
@@ -576,6 +598,7 @@
           var show = tag === "All" || p.tags.indexOf(tag) >= 0;
           c.style.display = show ? "" : "none";
         });
+        document.dispatchEvent(new CustomEvent("shelf:filter"));
       });
     });
   }
@@ -595,11 +618,27 @@
       : (PAGES.filter(function (p) { return p.id === page; })[0] || { label: "" }).label + " · " + data.site.name;
 
     initScrollChrome();
-    initReveal();
-    initCounters();
+    var hasMotion = document.documentElement.classList.contains("has-motion");
+    if (hasMotion && !window.gsap) {
+      document.documentElement.classList.remove("has-motion");
+      hasMotion = false;
+    }
+    if (!hasMotion) {
+      initReveal();
+      initCounters();
+    }
     initPaperDialog(data);
 
     document.documentElement.classList.add("is-ready");
+    document.dispatchEvent(new CustomEvent("site:rendered", { detail: { page: page, data: data } }));
+
+    window.setTimeout(function () {
+      if (document.documentElement.classList.contains("has-motion") && !window.__motionReady) {
+        document.documentElement.classList.remove("has-motion");
+        initReveal();
+        initCounters();
+      }
+    }, 2500);
   }
 
   document.addEventListener("DOMContentLoaded", function () {
